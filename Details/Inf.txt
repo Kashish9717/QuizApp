@@ -1,0 +1,9 @@
+
+
+
+
+=>quiz me :
+
+quiz.jsx me question/option, usestate: ek ques ek time , quesList me props pass
+
+=>next Qusion -> jab next kre to vo change hoye uske lie, questionList me button me onClick 
